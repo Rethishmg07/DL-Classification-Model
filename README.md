@@ -1,4 +1,5 @@
 # Developing a Neural Network Classification Model
+<img width="915" height="832" alt="image" src="https://github.com/user-attachments/assets/41ee89ac-8af6-4a30-ac49-7bf156e9d0c9" />
 
 ## AIM
 To develop a neural network classification model for the given dataset.
